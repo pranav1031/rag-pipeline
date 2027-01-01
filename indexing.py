@@ -4,7 +4,7 @@ from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
 
 # Document Loading
-loader = PyPDFLoader("data/textbook.pdf")
+loader = PyPDFLoader("data/selene_base_operations_handbook_rag.pdf")
 
 documents = loader.load()
 
